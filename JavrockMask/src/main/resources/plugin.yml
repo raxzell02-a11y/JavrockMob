@@ -1,0 +1,24 @@
+name: JavrockMask
+version: 1.0.0
+main: id.my.javrocksmp.mask.JavrockMask
+api-version: '1.21'
+authors: [Fras]
+description: Menyamar menjadi mob apa saja di Javrock SMP
+
+commands:
+  mask:
+    description: Menyamar menjadi mob apa saja
+    usage: /mask <nama_mob|off|list>
+    permission: javrockmask.use
+  unmask:
+    description: Melepas penyamaran mob
+    usage: /unmask
+    permission: javrockmask.use
+
+permissions:
+  javrockmask.use:
+    description: Izinkan memakai /mask dan /unmask
+    default: op
+  javrockmask.boss:
+    description: Izinkan menyamar menjadi Ender Dragon, Wither, dan Warden
+    default: op
