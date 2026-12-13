@@ -127,8 +127,7 @@ public class MaskManager implements Listener {
             }
 
             entity.teleport(target);
-            entity.setBodyYaw(target.getYaw());
-            entity.setHeadRotation(target.getYaw());
+            entity.setRotation(target.getYaw(), target.getPitch());
 
             for (Player other : Bukkit.getOnlinePlayers()) {
                 if (!other.equals(player) && other.canSee(player)) {
